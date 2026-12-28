@@ -247,6 +247,12 @@
       padding-inline: clamp(1rem, 4vw, 3.5rem);
     }
 
+    #publications {
+      width: 100%;
+      max-width: none;
+      padding-inline: clamp(1rem, 4vw, 3.5rem);
+    }
+
     .section-tag {
       font-size: 0.75rem;
       font-weight: 700;
@@ -345,6 +351,10 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.5rem;
+    }
+
+    #publications .projects-grid {
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .project-card {
@@ -556,6 +566,19 @@
       flex-shrink: 0;
     }
 
+    .cert-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #FAC775;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.25rem;
+    }
+
     .cert-name {
       font-size: 0.82rem;
       font-weight: 600;
@@ -695,7 +718,8 @@
     }
 
     @media (max-width: 760px) {
-      #projects {
+      #projects,
+      #publications {
         padding-inline: 1rem;
       }
 
@@ -1549,6 +1573,19 @@
       <div>
         <div class="cert-name">Data Science Intern</div>
         <div class="cert-issuer">Krish Tec</div>
+        <div class="cert-badge">View Certificate ↗</div>
+      </div>
+    </a>
+
+    <a
+      href="https://drive.google.com/file/d/12hAOWym8mPVf1xX33Dm_DJp0wrBvKfRX/view?usp=sharing"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="cert-card">
+      <i class="fas fa-award cert-icon" aria-hidden="true"></i>
+      <div>
+        <div class="cert-name">A Hybrid AI Framework for Personalized Diet Recommendation</div>
+        <div class="cert-issuer">ICSACS 2026</div>
         <div class="cert-badge">View Certificate ↗</div>
       </div>
     </a>
