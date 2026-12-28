@@ -241,6 +241,12 @@
       margin: 0 auto;
     }
 
+    #projects {
+      width: 100%;
+      max-width: none;
+      padding-inline: clamp(1rem, 4vw, 3.5rem);
+    }
+
     .section-tag {
       font-size: 0.75rem;
       font-weight: 700;
@@ -337,8 +343,8 @@
 
     .projects-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 2rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
     }
 
     .project-card {
@@ -368,7 +374,7 @@
       color: rgba(255, 255, 255, 0.55);
       line-height: 1.7;
       margin-bottom: 1rem;
-      white-space: pre-line;
+      white-space: normal;
     }
 
     .project-links {
@@ -688,6 +694,16 @@
       }
     }
 
+    @media (max-width: 760px) {
+      #projects {
+        padding-inline: 1rem;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 380px) {
       section {
         padding: 4rem 1rem;
@@ -740,13 +756,12 @@
       </div>
 
       <p class="hero-subtitle">
-        Final year AI &amp; Data Science student with hands-on
-        experience in Machine Learning, Data Analytics,
-        Generative AI, DevOps, and Cloud Technologies.
-        Experienced in building AI-powered applications and
-        ML solutions, while gaining practical enterprise
-        exposure to Digital Operations, incident management,
-        dashboards, Predictive Remote Maintenance, Azure, and AWS.
+        Final-year AI &amp; Data Science student building toward a
+        DevOps engineering career, with enterprise exposure to digital
+        operations, incident and service management, dashboards, and
+        Predictive Remote Maintenance. Familiar with Git, GitHub,
+        Jenkins, Docker, Azure, and AWS, and interested in cloud
+        infrastructure, CI/CD, automation, and reliable operations.
       </p>
 
       <div class="hero-btns">
